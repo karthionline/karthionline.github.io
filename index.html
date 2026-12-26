@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="mint">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karthi | Data Scientist &amp; Intraday Trader</title>
+    <link rel="stylesheet" href="styles.css?v=4">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-shell">
+        <!-- Left Icon Dock (Desktop) / Bottom App Bar (Mobile) -->
+        <aside class="dock" aria-label="Primary navigation">
+            <div class="dock-brand" title="Karthi | DS">
+                <span class="status-dot"></span>
+                <span class="brand-text">K<span>|</span>DS</span>
+            </div>
+
+            <nav class="dock-nav">
+                <button class="dock-btn active" data-tab="home" title="Overview">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </button>
+                <button class="dock-btn" data-tab="about" title="About Me">
+                    <i class="fas fa-user-astronaut"></i>
+                    <span>About</span>
+                </button>
+                <button class="dock-btn" data-tab="expertise" title="Technical Expertise">
+                    <i class="fas fa-microchip"></i>
+                    <span>Skills</span>
+                </button>
+                <button class="dock-btn" data-tab="experience" title="Experience">
+                    <i class="fas fa-briefcase"></i>
+                    <span>Work</span>
+                </button>
+                <button class="dock-btn" data-tab="projects" title="Featured Projects">
+                    <i class="fas fa-code-branch"></i>
+                    <span>Projects</span>
+                </button>
+                <button class="dock-btn" data-tab="contact" title="Contact">
+                    <i class="fas fa-envelope"></i>
+                    <span>Contact</span>
+                </button>
+            </nav>
+
+            <!-- Live Theme Switcher -->
+            <div class="dock-themes" aria-label="Theme switcher">
+                <button class="theme-dot" data-set-theme="mint" title="Stealth Mint"></button>
+                <button class="theme-dot" data-set-theme="amber" title="Obsidian Amber"></button>
+                <button class="theme-dot" data-set-theme="violet" title="Midnight Violet"></button>
+            </div>
+        </aside>
+
+        <!-- Dynamic Main Stage -->
+        <main class="stage">
+            <!-- Slim Top Status Bar -->
+            <header class="topbar">
+                <div class="topbar-title">
+                    <span class="mono-dim">karthionline.github.io /</span>
+                    <span id="activeViewLabel" class="active-label">home</span>
+                </div>
+                <div class="topbar-meta">
+                    <span class="live-pill"><span class="live-dot"></span> Select Full-Time &amp; Freelance</span>
+                    <div class="mobile-themes">
+                        <button class="theme-dot" data-set-theme="mint" title="Stealth Mint"></button>
+                        <button class="theme-dot" data-set-theme="amber" title="Obsidian Amber"></button>
+                        <button class="theme-dot" data-set-theme="violet" title="Midnight Violet"></button>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Views Container -->
+            <div class="views-wrapper">
+
+                <!-- 1. HOME / OVERVIEW VIEW -->
+                <section id="view-home" class="view active">
+                    <div class="hero-card">
+                        <div class="hero-visual">
+                            <div class="tech-node-network">
+                                <img src="karthi.png" alt="Karthi Profile" class="main-node-img">
+                                <div class="node-ring"></div>
+                            </div>
+                        </div>
+                        <div class="hero-text">
+                            <div class="eyebrow">DATA SCIENCE &bull; NSE INTRADAY TRADING</div>
+                            <h1>Hi, I'm <span class="highlight">Karthi</span>, Data Scientist &amp; Intraday Trader turning market data into actionable systems.</h1>
+                            <p class="hero-sub">Ex-Amazon ML Data Associate | Data Scientist &amp; Intraday Trader | Select Full-Time &amp; Freelance</p>
+                            <div class="hero-cta-group">
+                                <button class="btn" data-jump="projects"><i class="fas fa-bolt"></i> VIEW PROJECTS</button>
+                                <button class="btn btn-secondary" data-jump="contact"><i class="fas fa-paper-plane"></i> HIRE / CONNECT</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Interactive Metric Cards -->
+                    <div class="stats-grid">
+                        <button class="stat-card" data-jump="experience">
+                            <span class="stat-label">EXPERIENCE</span>
+                            <strong class="stat-value">3+ Years</strong>
+                            <span class="stat-sub">Amazon &bull; Omega &bull; Trading</span>
+                        </button>
+                        <button class="stat-card" data-jump="projects">
+                            <span class="stat-label">FEATURED BUILDS</span>
+                            <strong class="stat-value">2 Live</strong>
+                            <span class="stat-sub">ORB Scanner &bull; Trend ML</span>
+                        </button>
+                        <button class="stat-card" data-jump="about">
+                            <span class="stat-label">TRADING WINDOW</span>
+                            <strong class="stat-value">9:15–11:15</strong>
+                            <span class="stat-sub">IST &bull; NSE ORB &amp; VWAP</span>
+                        </button>
+                    </div>
+                </section>
+
+                <!-- 2. ABOUT VIEW -->
+                <section id="view-about" class="view">
+                    <h2 class="section-heading">ABOUT ME //</h2>
+                    <div class="panel">
+                        <p class="bio-text">
+                            Data Scientist and active NSE intraday cash-equity trader with over three years of experience transforming complex, large datasets into strategic business and market insights. I specialize in Python, SQL, predictive modeling, and real-time Streamlit analytics—building cloud-hosted Opening Range Breakout (ORB) scanners and trend-prediction pipelines during the morning session (9:15 AM – 11:15 AM IST). Currently taking on <strong>select freelance builds</strong> and open to the right <strong>Data Science or Analytics team</strong>.
+                        </p>
+                    </div>
+
+                    <h3 class="sub-heading">EDUCATION &amp; CERTIFICATIONS</h3>
+                    <div class="credentials-grid">
+                        <div class="cred-card">
+                            <i class="fas fa-certificate cred-icon"></i>
+                            <h4>IBM Data Science Professional Certificate</h4>
+                            <p>Coursera (May 2026)</p>
+                        </div>
+                        <div class="cred-card">
+                            <i class="fas fa-robot cred-icon"></i>
+                            <h4>AI Agents: Intensive Vibe Coding Course</h4>
+                            <p>Google &amp; Kaggle (June 2026)</p>
+                        </div>
+                        <div class="cred-card">
+                            <i class="fas fa-graduation-cap cred-icon"></i>
+                            <h4>Bachelor of Computer Science</h4>
+                            <p>University of Madras (GPA: 7.84)</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 3. EXPERTISE VIEW -->
+                <section id="view-expertise" class="view">
+                    <h2 class="section-heading">TECHNICAL EXPERTISE</h2>
+                    <div class="expertise-grid">
+                        <div class="expertise-card">
+                            <div class="card-header">
+                                <i class="fas fa-brain card-icon"></i>
+                                <h3>CORE DATA SCIENCE &amp; ML</h3>
+                            </div>
+                            <p>Predictive Modeling, Classification &amp; Regression, Feature Engineering (SMA, EMA, RSI, MACD, Bollinger Bands), EDA.</p>
+                            <div class="tech-tags">
+                                <span class="tag"><i class="fab fa-python"></i> Scikit-Learn</span>
+                                <span class="tag"><i class="fas fa-chart-line"></i> Statistics</span>
+                            </div>
+                        </div>
+
+                        <div class="expertise-card">
+                            <div class="card-header">
+                                <i class="fas fa-code card-icon"></i>
+                                <h3>MARKET TOOLING &amp; PIPELINES</h3>
+                            </div>
+                            <p>Python (NumPy, Pandas, Streamlit), Node.js, SQL, Neon PostgreSQL, Cloud-Hosted Market Scanners &amp; Dashboards.</p>
+                            <div class="tech-tags">
+                                <span class="tag"><i class="fas fa-table"></i> Pandas</span>
+                                <span class="tag"><i class="fas fa-database"></i> SQL / Postgres</span>
+                            </div>
+                        </div>
+
+                        <div class="expertise-card">
+                            <div class="card-header">
+                                <i class="fas fa-chart-area card-icon"></i>
+                                <h3>INTRADAY TRADING &amp; CLOUD</h3>
+                            </div>
+                            <p>NSE Cash-Equity Intraday (MIS), 5-min &amp; 15-min ORB &amp; VWAP Setups, AWS (SageMaker, GroundTruth+), Git &amp; Codespaces.</p>
+                            <div class="tech-tags">
+                                <span class="tag"><i class="fab fa-aws"></i> AWS</span>
+                                <span class="tag"><i class="fab fa-git-alt"></i> Git</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 4. EXPERIENCE VIEW -->
+                <section id="view-experience" class="view">
+                    <h2 class="section-heading">EXPERIENCE &amp; CURRENT FOCUS</h2>
+                    <div class="experience-list">
+                        <div class="experience-card">
+                            <div class="exp-header">
+                                <h3>Data Scientist &amp; Intraday Trader <span class="company">| Freelance &amp; Proprietary Trading</span></h3>
+                                <span class="exp-date">2025 – Present</span>
+                            </div>
+                            <ul class="exp-bullets">
+                                <li>Actively trade liquid NSE cash equities (MIS) during the morning session (9:15 AM – 11:15 AM IST) using disciplined 5-min/15-min Opening Range Breakout (ORB) and VWAP confirmation setups.</li>
+                                <li>Build and deploy cloud-hosted Python, Node.js, Neon PostgreSQL, and Streamlit market-breadth scanners using zero-broker-login architectures for real-time manual trade selection.</li>
+                                <li>Partner on select freelance engagements covering custom Streamlit dashboards, Python/SQL automation, data pipelines, and financial/operational analytics.</li>
+                            </ul>
+                        </div>
+
+                        <div class="experience-card">
+                            <div class="exp-header">
+                                <h3>ML Data Associate <span class="company">| Amazon</span></h3>
+                                <span class="exp-date">2022 – 2024</span>
+                            </div>
+                            <ul class="exp-bullets">
+                                <li>Processed and validated massive datasets utilizing AWS SageMaker GroundTruth+ to optimize training inputs for machine learning models, contributing to a 20% improvement in downstream decision-making accuracy.</li>
+                                <li>Promoted into a client-facing role in the second year, serving as the primary point of contact for clarifying complex project requirements with US-based project managers and clients.</li>
+                                <li>Spearheaded agile coordination and authored comprehensive technical SOPs to successfully onboard three entirely new workflows, reducing the data preprocessing lifecycle by 30%.</li>
+                                <li>Engineered and evaluated strategic prompts to fine-tune LLM behaviors, increasing execution efficiency by 25%.</li>
+                            </ul>
+                        </div>
+
+                        <div class="experience-card">
+                            <div class="exp-header">
+                                <h3>Reimbursement &amp; Data Analyst <span class="company">| Omega Healthcare Services</span></h3>
+                                <span class="exp-date">2024 – 2025</span>
+                            </div>
+                            <ul class="exp-bullets">
+                                <li>Managed, audited, and interpreted highly sensitive healthcare metrics within the US Healthcare Revenue Cycle Management (RCM) space.</li>
+                                <li>Transitioned to complex medical bill denial management, utilizing data analysis to identify root causes behind systemic payment variances and mitigate financial leakage.</li>
+                                <li>Paired quantitative data metrics with high-stakes negotiations to resolve payment conflicts and optimize operational KPIs.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 5. PROJECTS VIEW (ONLY nse-orb-scanner & NIFTY 50) -->
+                <section id="view-projects" class="view">
+                    <h2 class="section-heading">FEATURED PROJECTS</h2>
+                    <div class="project-grid">
+                        <div class="project-card">
+                            <div class="project-icon-wrapper">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <h3>nse-orb-scanner</h3>
+                            <p>Cloud-hosted, real-time NSE market breadth and 5-minute / 15-minute Opening Range Breakout (ORB) scanner tracking a 100-stock universe (Nifty 50 &amp; Nifty Next 50). Built with a zero-broker-login architecture so no broker keys sit in the cloud, feeding a live Streamlit dashboard via Neon PostgreSQL.</p>
+                            <div class="project-tech">Python | Node.js | Neon PostgreSQL | Streamlit</div>
+                            <a href="https://github.com/karthionline/nse-orb-scanner" class="btn-repo" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-github"></i> View Repository
+                            </a>
+                        </div>
+
+                        <div class="project-card">
+                            <div class="project-icon-wrapper">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3>NIFTY 50 STOCK TREND PREDICTION</h3>
+                            <p>End-to-end machine learning pipeline predicting short-term stock direction using historical NSE OHLCV data, engineered technical indicators (SMA, EMA, RSI, MACD, Bollinger Bands), and an interactive Streamlit dashboard.</p>
+                            <div class="project-tech">Python | Scikit-Learn | Pandas | Streamlit</div>
+                            <a href="https://github.com/karthionline/NIFTY50-Stock-Trend-Prediction" class="btn-repo" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-github"></i> View Repository
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 6. CONTACT VIEW -->
+                <section id="view-contact" class="view">
+                    <h2 class="section-heading">GET IN TOUCH</h2>
+                    <div class="panel" style="margin-bottom: 24px;">
+                        <p class="bio-text">
+                            Currently taking on select freelance builds and open to the right Data Science or Analytics team. Based in Chennai, India — available for remote, hybrid, and on-site opportunities.
+                        </p>
+                    </div>
+                    <div class="contact-actions">
+                        <a href="mailto:karthionline000@gmail.com" class="contact-action">
+                            <i class="fas fa-envelope"></i>
+                            <span>Email</span>
+                            <strong>karthionline000@gmail.com</strong>
+                        </a>
+
+                        <a href="tel:+916369791186" class="contact-action">
+                            <i class="fas fa-phone"></i>
+                            <span>Phone</span>
+                            <strong>+91 63697 91186</strong>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/karthi-data" target="_blank" rel="noopener noreferrer" class="contact-action">
+                            <i class="fab fa-linkedin-in"></i>
+                            <span>LinkedIn</span>
+                            <strong>linkedin.com/in/karthi-data</strong>
+                        </a>
+                    </div>
+                </section>
+
+            </div>
+
+            <footer class="stage-footer">
+                <span>&copy; 2026 KARTHI | All rights reserved.</span>
+                <div class="footer-icons">
+                    <a href="https://github.com/karthionline" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/karthi-data" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:karthionline000@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <script>
+        // Tab / Dynamic View Switching
+        const dockBtns = document.querySelectorAll('.dock-btn');
+        const jumpBtns = document.querySelectorAll('[data-jump]');
+        const views = document.querySelectorAll('.view');
+        const activeViewLabel = document.getElementById('activeViewLabel');
+        const stage = document.querySelector('.stage');
+
+        function switchTab(tabId) {
+            views.forEach(v => v.classList.toggle('active', v.id === 'view-' + tabId));
+            dockBtns.forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+            if (activeViewLabel) activeViewLabel.textContent = tabId;
+            if (history.replaceState) {
+                history.replaceState(null, '', '#' + tabId);
+            }
+            if (stage) stage.scrollTo({ top: 0, behavior: 'smooth' });
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        dockBtns.forEach(btn => {
+            btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+        });
+
+        jumpBtns.forEach(btn => {
+            btn.addEventListener('click', () => switchTab(btn.dataset.jump));
+        });
+
+        // Respect URL hash on load (e.g. #contact, #projects)
+        const initialHash = window.location.hash.replace('#', '');
+        const validTabs = ['home', 'about', 'expertise', 'experience', 'projects', 'contact'];
+        if (validTabs.includes(initialHash)) {
+            switchTab(initialHash);
+        }
+
+        // Live Theme Switcher with localStorage persistence
+        const themeButtons = document.querySelectorAll('[data-set-theme]');
+        const rootEl = document.documentElement;
+
+        function applyTheme(themeName) {
+            rootEl.setAttribute('data-theme', themeName);
+            themeButtons.forEach(b => b.classList.toggle('active', b.dataset.setTheme === themeName));
+            try { localStorage.setItem('karthi-theme', themeName); } catch (e) {}
+        }
+
+        themeButtons.forEach(btn => {
+            btn.addEventListener('click', () => applyTheme(btn.dataset.setTheme));
+        });
+
+        let savedTheme = 'mint';
+        try { savedTheme = localStorage.getItem('karthi-theme') || 'mint'; } catch (e) {}
+        applyTheme(savedTheme);
+    </script>
+</body>
+</html>
